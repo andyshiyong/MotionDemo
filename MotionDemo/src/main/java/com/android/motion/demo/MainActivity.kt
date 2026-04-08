@@ -4,6 +4,7 @@ import android.content.Intent
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.widget.TextView
+import com.android.motion.demo.carousel.MainCarouselActivity
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,6 +37,10 @@ class MainActivity : AppCompatActivity() {
         }
         findViewById<TextView>(R.id.tv6).setOnClickListener {
             val intent = Intent(this, MainDemoActivity::class.java)
+            startActivity(intent)
+        }
+        findViewById<TextView>(R.id.tv7).setOnClickListener {
+            val intent = Intent(this, MainCarouselActivity::class.java)
             startActivity(intent)
         }
     }

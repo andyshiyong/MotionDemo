@@ -17,6 +17,11 @@
         <activity android:name=".Style5Activity"/>
         <activity android:name=".Style4Activity"/>
         <activity android:name=".MainDemoActivity"/>
+
+        <activity android:name=".carousel.CircularFlowDemoActivity"/>
+        <activity android:name=".carousel.MainCarouselActivity"/>
+        <activity android:name=".carousel.CarouselHelperActivity" />
+
         <activity android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
